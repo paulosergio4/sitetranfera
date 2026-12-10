@@ -249,7 +249,7 @@ footer a { color: var(--ink2); }
   <div class="bar">
     <a class="logo" href="#topo"><i>⇄</i><span id="brand">Transfera</span></a>
     <nav class="links" aria-label="Principal">
-      <a href="#como">Como funciona</a><a href="#regras">Regras</a><a href="#instalacao">Instalação</a><a href="#precos">Preços</a><a href="#faq">Dúvidas</a><a href="#suporte">Suporte</a>
+      <a href="#como">Como funciona</a><a href="#regras">Regras</a><a href="#novidades">Novidades</a><a href="#instalacao">Instalação</a><a href="#precos">Preços</a><a href="#faq">Dúvidas</a><a href="#suporte">Suporte</a>
     </nav>
     <a class="btn primary small" href="#teste">Teste grátis</a>
   </div>
@@ -328,7 +328,7 @@ footer a { color: var(--ink2); }
   </div>
 
   <div class="steps" aria-label="Etapas de uso">
-    <div class="step"><span class="n">1</span><h3>Planilha</h3><p>Um arquivo Excel (.xlsx) ou CSV com <code>Lj</code>, <code>Item</code>, <code>Descricao</code> e <code>Quant</code>. Só as linhas negativas entram.</p></div>
+    <div class="step"><span class="n">1</span><h3>Planilha</h3><p>Um arquivo Excel (.xlsx) ou CSV com <code>Lj</code>, <code>Item</code>, <code>Descricao</code> e <code>Quant</code>. Só as linhas negativas entram. Ou uma <strong>lista exata</strong> com loja, item e quantidade.</p></div>
     <div class="step"><span class="n">2</span><h3>Simulação</h3><p>Entra no ERP, consulta tudo e gera o relatório do que seria transferido. Nada é lançado.</p></div>
     <div class="step"><span class="n">3</span><h3>Ensaio</h3><p>Lança poucos itens na nota sem emitir, para você ver na tela do ERP que ficou certo.</p></div>
     <div class="step"><span class="n">4</span><h3>Execução</h3><p>Lança e emite as notas. Os itens emitidos ficam registrados para nunca repetir.</p></div>
@@ -343,11 +343,25 @@ footer a { color: var(--ink2); }
     <div class="rule"><dt>Quantidade</dt><dd>Falta em módulo, arredondada para cima, <strong>mais folga</strong> de metade da sobra do depósito, até 500, em degraus de 50.</dd></div>
     <div class="rule"><dt>Estoque</dt><dd>Sem estoque, com estoque negativo ou menor que a falta: <strong>o item é pulado</strong> e aparece no relatório.</dd></div>
     <div class="rule"><dt>Faixa da nota</dt><dd>Você define o valor mínimo e o máximo. A nota <strong>fecha ao passar do mínimo</strong> e nunca ultrapassa o máximo.</dd></div>
-    <div class="rule"><dt>CST e CFOP</dt><dd>CST 060 com CFOP 5409. CST 000 ou 090 com CFOP 5152, digitando 090 e zerando o ICM. <strong>Outra combinação vai para revisão.</strong></dd></div>
+    <div class="rule"><dt>CST e CFOP</dt><dd>O CFOP decide: 5409 lança com CST 060; 5152 lança com 090, zerando o ICM. <strong>Outro CFOP vai para revisão.</strong></dd></div>
     <div class="rule"><dt>Item na nota</dt><dd>Se o ERP perguntar sobre exclusão de um item já lançado, o Transfera responde <strong>Não</strong> e segue a partir da quantidade.</dd></div>
     <div class="rule"><dt>Lojas</dt><dd>Uma nota por loja de destino, na ordem da planilha. Sobrou item que não coube, ele vai para a nota seguinte.</dd></div>
     <div class="rule"><dt>Sem duplicar</dt><dd>Cada item emitido fica num registro. Rodar a mesma planilha de novo <strong>não gera nota em dobro</strong>.</dd></div>
     <div class="rule"><dt>Relatórios</dt><dd>Planilhas de resultado e de pendentes, no mesmo formato da sua planilha, prontas para o Excel.</dd></div>
+  </dl>
+</section>
+
+<section id="novidades" class="wrap" style="padding-top:0">
+  <span class="eyebrow">Versão 1.0.84</span>
+  <h2 style="margin-top:16px;max-width:22ch">Além das transferências</h2>
+  <p class="lead" style="margin-top:14px">Quem já usa o Transfera recebe o aviso de nova versão no próprio programa.</p>
+  <dl class="rules">
+    <div class="rule"><dt>Lista exata</dt><dd>Planilha com loja, item e quantidade: o Transfera manda <strong>exatamente o que está na lista</strong>, sem folga.</dd></div>
+    <div class="rule"><dt>Acerto de estoque</dt><dd>Zera os negativos de uma loja pelo acerto de inventário. Lê o saldo de cada item na tela e <strong>lança só o que falta para zerar</strong>.</dd></div>
+    <div class="rule"><dt>Perdas</dt><dd>Lança a planilha de perdas na quebra do ERP, com o motivo e o vendedor que você escolher.</dd></div>
+    <div class="rule"><dt>WhatsApp</dt><dd>No fim de cada execução, a <strong>mensagem com o número das notas</strong> já vem pronta e copiada para enviar ao grupo.</dd></div>
+    <div class="rule"><dt>Notas abertas</dt><dd>Um PDF único com os DANFEs de todas as notas abertas no ERP, em ordem de loja.</dd></div>
+    <div class="rule"><dt>Tela pequena</dt><dd>Em monitores menores, a janela se reorganiza e a <strong>tela do ERP aparece inteira</strong>.</dd></div>
   </dl>
 </section>
 
